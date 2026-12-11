@@ -10,6 +10,7 @@ library(rstudioapi)
 
 # ---- Khoa API ----
 api_key <- "E5pJ6MGObondkpIVzhASQ=="
+vHj6cUvcQKQpbs66XBfpiQ==
 
 # ---- Ham hoi AI ve file dang mo ----
 hoi_ai <- function(cau_hoi = "Giải thích file này làm gì và chỉ ra lỗi nếu có.") {
